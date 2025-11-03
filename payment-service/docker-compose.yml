@@ -1,0 +1,10 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: dockerfile
+    ports:
+      - "8084:8080"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"  
+
